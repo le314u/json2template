@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "liquidjs": "^10.17.0"
+    "liquidjs": "^10.25.7"
   }
 }
